@@ -16,43 +16,75 @@
   .muted { color: rgba(234,242,236,0.55); font-size: 14px; }
   ul { padding-left: 20px; }
   strong { color: #EAF2EC; }
+  .draft { border:2px solid #F59E0B; color:#F59E0B; padding:10px 14px; border-radius:8px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Privacy Policy</h1>
-  <p class="muted">Money IQ: AI Wealth Coach. Last updated: November 21, 2026.</p>
+  <!-- DRAFT: remove this banner and every LAWYER comment only after counsel signs off. Do not merge
+       before the agentic coach ships: this text describes features the live app does not have yet. -->
+  <p class="draft"><strong>DRAFT, not in effect.</strong> The current policy remains in force until this
+  version is published with an effective date.</p>
 
-  <p>Money IQ is a personal-finance coaching app. It reads your financial data to give you tailored
-  advice — and nothing more. <strong>Money IQ never moves your money</strong>, never sells your data,
-  and shows no ads. This policy explains exactly what we collect, why, and how to delete it.</p>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Money IQ: AI Money Coach. Version [POLICY_VERSION]. Last updated: [DATE].</p>
+
+  <!-- LAWYER P1: GLBA. A personal-finance app that holds bank data is likely a "financial
+       institution" under GLBA: initial/annual privacy notice form, Safeguards Rule program, and
+       whether the agent's sharing with merchants/recipients is a permitted "at the consumer's
+       direction" disclosure. Also CCPA/CPRA + other state privacy laws (GLBA exemption is partial). -->
+  <p>Money IQ is an AI money coach and agent. It reads your financial data to find money moves, and,
+  if you turn on <strong>Full Permission</strong>, it carries those moves out for you: it sends
+  emails, cancels subscriptions, contacts companies and sets up services in your name. Money IQ never
+  sells your data and shows no ads. This policy explains what we collect, why, who receives it, and
+  how to delete it. Our <a href="https://moneyiq-live.vercel.app/terms">Terms of Service</a> explain what the agent is allowed to do.</p>
 
   <h2>What we collect</h2>
   <ul>
     <li><strong>Bank &amp; transaction data (read-only, via Plaid).</strong> If you choose to link a
     bank account, we use <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid</a> to import
-    your accounts and transaction history in <strong>read-only</strong> form — institution, balances,
-    and spending. We use this to compute your cash flow and money leaks, to ground the coach's advice in your real
-    numbers, and to generate your spending alerts — see “AI processing” below for what is sent to our
-    AI providers and when. We cannot and do not initiate payments or move funds. Bank login
-    credentials are handled by Plaid and are never seen or stored by Money IQ.</li>
+    your accounts and transaction history in <strong>read-only</strong> form: institution, balances,
+    and spending (and, if you choose, loans and investments). We use it to compute your cash flow and
+    money leaks, to ground the coach's advice and actions in your real numbers, to generate your
+    spending alerts, to confirm that an action worked (for example that a cancelled subscription
+    stopped charging), and to verify the savings and earnings our fees are based on. Our bank
+    connection cannot initiate payments or move funds. Bank login credentials are handled by Plaid and
+    are never seen or stored by Money IQ.</li>
     <li><strong>Your profile.</strong> The job, income, skills, and goals you tell the coach (typed in
     chat or during setup) are stored so it can give station-appropriate advice next time.</li>
-    <li><strong>Your chat messages and the coach's replies.</strong> Sent to our server to generate a
-    response and stored so your conversation is there when you return.</li>
+    <li><strong>Your chat messages and the coach's replies</strong>, including progress updates from
+    tasks the agent runs in the background. Stored so your conversation is there when you return.</li>
     <li><strong>Your account email and an account identifier.</strong> Used to sign you in and to link
     your data to you. You can also sign in with Apple.</li>
-    <li><strong>An email address you choose to leave as a guest.</strong> You can use Money IQ without
-    an account. If you choose to leave an email address while using the app as a guest, we store it
-    and use it to send you emails from Money IQ — your money moves, check-ins, and reminders to come
-    back. Leaving an email is optional and is never required to use the app. Every email has an
-    unsubscribe link.</li>
-    <li><strong>An email address you leave on our website.</strong> If you enter your email on the
-    Money IQ website, we store it and use it to send you emails from Money IQ. It is optional, and
-    every email has an unsubscribe link.</li>
-    <li><strong>Subscription status.</strong> Whether you have an active Pro subscription.</li>
+    <!-- LAWYER P2: storing OAuth tokens / browser sessions for third-party accounts (security
+         obligations, breach-notification exposure, whether the email account's own terms permit it). -->
+    <li><strong>Accounts you connect for the agent.</strong> If you connect an email account or sign in
+    to another service so the agent can act there, we store the access token or signed-in session the
+    agent needs, encrypted and server-side only. We do not store passwords where the service offers a
+    token or session instead. The agent reads the messages and pages it needs to finish a task (for
+    example a merchant's reply to a cancellation, or a customer's message to your business).</li>
+    <li><strong>The agent's action log.</strong> Each action the agent takes for you: what it did, for
+    which merchant or recipient, the message it sent, when, and the result. Shown to you in the app.</li>
+    <!-- LAWYER P3: consent-record fields and retention after account deletion (conflicts with the
+         "delete removes everything" promise; needs a stated legal basis + period). -->
+    <li><strong>Your consent record.</strong> Each time you agree to our Terms, turn Full Permission on
+    or off, or save or remove a card: your user ID, the date and time, the Terms version, your IP
+    address and your device.</li>
+    <li><strong>Payment information.</strong> Your saved card is collected and stored by
+    <a href="https://stripe.com/privacy">Stripe</a>. We receive only the card brand, last four digits,
+    expiry and a Stripe reference, plus the history of fees we charged and the savings or earnings
+    each fee was based on.</li>
+    <li><strong>Business accounts the agent sets up for you.</strong> If the agent opens a Stripe
+    account or other business tool for you, we receive that account's status, payouts and
+    customer-payment totals, to show your earnings and verify our fees. Stripe may require identity
+    details (for example name, date of birth, address, last 4 of SSN) to open the account; where you
+    provide them through us, we pass them to Stripe and keep only what is needed to keep the account
+    running.</li>
+    <li><strong>An email address you choose to leave as a guest or on our website.</strong> Stored and
+    used to send you emails from Money IQ. Optional; every email has an unsubscribe link.</li>
+    <li><strong>Subscription status.</strong> Whether you have an active App Store subscription.</li>
     <li><strong>Basic in-app analytics.</strong> Which screens and actions are used, to improve the
-    app. This is never used to track you across other apps or websites.</li>
+    app. Never used to track you across other apps or websites.</li>
   </ul>
   <p>All of the above is linked to your account and used only to run and improve Money IQ. We do
   <strong>not</strong> collect health, fitness, photo, contacts, or location data.</p>
@@ -62,10 +94,10 @@
   leaves your phone and is never sent to us.</p>
 
   <h2>AI processing</h2>
-  <p>We use third-party AI providers: <strong>Google LLC</strong> (Gemini models), which handles
-  most requests; <strong>Anthropic, PBC</strong> (Claude models), which answers coaching chats for
-  some users; and <strong>Groq, Inc.</strong> and <strong>OpenRouter, Inc.</strong>, used only as
-  fallbacks when the primary provider is unavailable. Your data is sent to them in two situations:</p>
+  <p>We use third-party AI providers: <strong>Google LLC</strong> (Gemini models),
+  <strong>Anthropic, PBC</strong> (Claude models), and <strong>Groq, Inc.</strong> and
+  <strong>OpenRouter, Inc.</strong>, used as fallbacks when the primary provider is unavailable. Your
+  data is sent to them in three situations:</p>
   <ul>
     <li><strong>Coaching replies (chat).</strong> Your message text, recent chat history, and a
     summary of your profile and cash flow (balances, income, spending by merchant and category,
@@ -74,49 +106,83 @@
     your bank, the transaction (merchant, amount, category), a rolling 90-day summary of your
     spending by category, your active goals and spending limits, and your profile (job, station,
     monthly income, net-worth goal) are sent to the model so it can judge whether a purchase is
-    worth alerting you about. This happens automatically as new transactions arrive, without you
-    opening the app.</li>
+    worth alerting you about. This happens automatically, without you opening the app.</li>
+    <li><strong>Agent tasks (with Full Permission on).</strong> To plan and carry out an action, the
+    model receives the data above plus what the task needs: for example the subscription and its
+    charges, the merchant's contact details and replies, the content of messages in a connected email
+    account that relate to the task, and the pages of a website the agent is using for you. This
+    happens in the background, without you opening the app.</li>
   </ul>
-  <p>The app asks for your permission, describing both of the uses above, before your
-  first coach message and before you link a bank. If you do not agree, the app sends nothing to
-  any AI provider. Each provider processes your data solely to return that reply or alert, under
+  <p>The app asks for your permission before your first coach message, before you link a bank, and
+  before Full Permission turns on. If you do not agree, the app sends nothing to any AI provider.
+  Each provider processes your data solely to return that reply, alert or task step, under
   data-protection terms that provide protection equal to this policy, and none receives your bank
-  login credentials. Replies and alerts are AI-generated for
-  guidance and are not professional financial, legal, or tax advice.</p>
+  login credentials.</p>
+
+  <!-- LAWYER P4: disclosures to merchants/recipients are not "service providers"; confirm the
+       wording satisfies GLBA/CCPA "sharing" definitions and the App Store privacy label. -->
+  <h2>What the agent shares when it acts for you</h2>
+  <p>When the agent acts for you, it shares the details the action needs with the company or person
+  on the other side. For example, to cancel a subscription it sends the merchant your name, the email
+  on the account, and the account or order details needed to find it; to ask a lender for a lower rate
+  it sends your name and account details. It shares only what the task needs, and every message it
+  sends is in your action log. What the recipient does with it is governed by their own privacy
+  policy.</p>
 
   <h2>Who we share with</h2>
-  <p>We share data only with the service providers that make the app work: <strong>Plaid</strong>
-  (bank connectivity), <strong>Supabase</strong> (secure database and authentication),
-  <strong>Google</strong> (the Gemini model that generates coaching), <strong>Anthropic</strong>
-  (the Claude model that generates coaching for some users), <strong>Groq</strong> and
-  <strong>OpenRouter</strong> (backup AI providers used only when the primary one is unavailable),
-  and <strong>Resend</strong> (delivers
-  the product emails we send you — it receives your email address and the contents of that email,
-  which can include your first name and a summary of your recent spending and goals). Each provider processes your data solely
-  to deliver its service to us, under data-protection terms that provide protection equal to this
-  policy. We do not sell your data or share it with advertisers.</p>
+  <p>Besides the recipients of actions above, we share data only with the service providers that make
+  the app work: <strong>Plaid</strong> (bank connectivity), <strong>Supabase</strong> (secure database
+  and authentication), <strong>Google</strong>, <strong>Anthropic</strong>, <strong>Groq</strong> and
+  <strong>OpenRouter</strong> (AI models, as described above), <strong>Stripe</strong> (stores your
+  card, processes our fees, and runs any payment account the agent opens for you),
+  <strong>Resend</strong> (delivers the product emails we send you: your email address and that
+  email's contents, which can include your first name and a summary of your spending and goals),
+  [EMAIL SENDING PROVIDER for agent-sent mail], [CLOUD BROWSER PROVIDER the agent uses to act on
+  websites; it sees the pages and sessions involved], and [SOCIAL POSTING PROVIDER]. Each provider
+  processes your data solely to deliver its service to us, under data-protection terms that provide
+  protection equal to this policy. We do not sell your data or share it with advertisers.</p>
 
-  <h2>Subscriptions</h2>
-  <p>Subscriptions are processed by Apple through the App Store. We never see or store your payment
-  details. Manage or cancel anytime in your App Store account settings.</p>
+  <h2>Payments</h2>
+  <p>Our fees are charged to the card you saved at signup, as described in our Terms. Stripe stores
+  the card; we never see or store your full card number. App Store subscriptions, if any, are
+  processed by Apple; manage or cancel them in your App Store account settings.</p>
 
+  <h2>Your choices</h2>
+  <ul>
+    <li>Turn Full Permission off in Settings at any time. The agent stops starting new actions.</li>
+    <li>Disconnect any connected account or linked bank in Settings. We delete the stored token or
+    session.</li>
+    <li>Remove your saved card in Settings.</li>
+    <li>Withdraw AI-data consent in Settings. The app then sends nothing new to AI providers.</li>
+  </ul>
+
+  <!-- LAWYER P5: state privacy rights (access, deletion, correction, opt-out) and the request process. -->
   <h2>Deleting your data</h2>
   <p>In the app, open <strong>Settings (gear icon) → Delete account</strong> to permanently remove your
-  profile, chats, goals, any email address you left as a guest, and any linked-bank data from our
-  servers. This also revokes our access to your linked bank. Uninstalling the app stops all data
-  collection. Can't open the app? See
+  profile, chats, goals, agent action log, connected-account tokens and sessions, any email address you
+  left as a guest, and any linked-bank data from our servers. This also revokes our access to your
+  linked bank and connected accounts. We keep only what the law or a dispute requires: your consent
+  record and the record of fees charged and what each was based on, for [N] years. Accounts the agent
+  opened for you with other companies (for example a Stripe account) stay yours; close them with that
+  company. Can't open the app? See
   <a href="https://benharveyai.com/moneyiq-delete.html">how to delete your account and data</a>.</p>
 
   <h2>Data retention &amp; security</h2>
-  <p>Your data is retained until you delete your account. It is stored with per-user access controls so
-  only you can read your own records, encrypted in transit and at rest. Bank access tokens are held
-  server-side only and never exposed to the app.</p>
+  <p>Your data is retained until you delete your account, except as stated above. It is stored with
+  per-user access controls so only you can read your own records, encrypted in transit and at rest.
+  Bank access tokens and connected-account tokens and sessions are held server-side only and never
+  exposed to the app.</p>
 
   <h2>Children</h2>
-  <p>Money IQ is not directed to children under 13.</p>
+  <p>Money IQ is for adults 18 and over and is not directed to children.</p>
+
+  <h2>Changes</h2>
+  <p>Each version of this policy has a version number. If a change lets us use or share your data in a
+  materially new way, we will ask for your agreement in the app before it applies to you.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:bharv14@gmail.com">bharv14@gmail.com</a>.</p>
+  <p>Questions about this policy: <a href="mailto:bharv14@gmail.com">bharv14@gmail.com</a>.
+  [PHYSICAL MAILING ADDRESS]</p>
 </div>
 </body>
 </html>
