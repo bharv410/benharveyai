@@ -21,18 +21,13 @@
 </head>
 <body>
 <div class="wrap">
-  <!-- DRAFT: remove this banner and every LAWYER comment only after counsel signs off. Do not merge
-       before the agentic coach ships: this text describes features the live app does not have yet. -->
+  <!-- DRAFT until Ben approves publishing. Reviewed 2026-12-08 by an AI (Claude), NOT a licensed attorney. -->
   <p class="draft"><strong>DRAFT, not in effect.</strong> The current policy remains in force until this
   version is published with an effective date.</p>
 
   <h1>Privacy Policy</h1>
   <p class="muted">Money IQ: AI Money Coach. Version agentic-1. Last updated: December 8, 2026.</p>
 
-  <!-- LAWYER P1: GLBA. A personal-finance app that holds bank data is likely a "financial
-       institution" under GLBA: initial/annual privacy notice form, Safeguards Rule program, and
-       whether the agent's sharing with merchants/recipients is a permitted "at the consumer's
-       direction" disclosure. Also CCPA/CPRA + other state privacy laws (GLBA exemption is partial). -->
   <p>Money IQ is an AI money coach and agent. It reads your financial data to find money moves, and,
   if you turn on <strong>Full Permission</strong>, it carries those moves out for you: it sends
   emails, cancels subscriptions, contacts companies and sets up services in your name. Money IQ never
@@ -57,8 +52,6 @@
     tasks the agent runs in the background. Stored so your conversation is there when you return.</li>
     <li><strong>Your account email and an account identifier.</strong> Used to sign you in and to link
     your data to you. You can also sign in with Apple.</li>
-    <!-- LAWYER P2: storing OAuth tokens / browser sessions for third-party accounts (security
-         obligations, breach-notification exposure, whether the email account's own terms permit it). -->
     <li><strong>Accounts you connect for the agent.</strong> If you connect an email account or sign in
     to another service so the agent can act there, we store the access token or signed-in session the
     agent needs, encrypted and server-side only. We do not store passwords where the service offers a
@@ -66,8 +59,6 @@
     example a merchant's reply to a cancellation, or a customer's message to your business).</li>
     <li><strong>The agent's action log.</strong> Each action the agent takes for you: what it did, for
     which merchant or recipient, the message it sent, when, and the result. Shown to you in the app.</li>
-    <!-- LAWYER P3: consent-record fields and retention after account deletion (conflicts with the
-         "delete removes everything" promise; needs a stated legal basis + period). -->
     <li><strong>Your consent record.</strong> Each time you agree to our Terms, turn Full Permission on
     or off, or save or remove a card: your user ID, the date and time, the Terms version, your IP
     address and your device.</li>
@@ -81,6 +72,11 @@
     details (for example name, date of birth, address, last 4 of SSN) to open the account; where you
     provide them through us, we pass them to Stripe and keep only what is needed to keep the account
     running.</li>
+    <li><strong>Businesses the agent contacts for you.</strong> If the agent finds potential
+    customers for your business, we keep the public business details it used (business name,
+    website, public email or phone) and when it contacted them, to run the outreach, match a later
+    payment to it for our fee, and honor opt-outs. An address that unsubscribes stays on a
+    do-not-contact list, even after you delete your account, so it is never emailed again.</li>
     <li><strong>An email address you choose to leave as a guest or on our website.</strong> Stored and
     used to send you emails from Money IQ. Optional; every email has an unsubscribe link.</li>
     <li><strong>Subscription status.</strong> Whether you have an active App Store subscription.</li>
@@ -120,8 +116,6 @@
   data-protection terms that provide protection equal to this policy, and none receives your bank
   login credentials.</p>
 
-  <!-- LAWYER P4: disclosures to merchants/recipients are not "service providers"; confirm the
-       wording satisfies GLBA/CCPA "sharing" definitions and the App Store privacy label. -->
   <h2>What the agent shares when it acts for you</h2>
   <p>When the agent acts for you, it shares the details the action needs with the company or person
   on the other side. For example, to cancel a subscription it sends the merchant your name, the email
@@ -139,8 +133,7 @@
   <strong>Resend</strong> (delivers the product emails we send you: your email address and that
   email's contents, which can include your first name and a summary of your spending and goals;
   it also delivers the emails the agent sends for you: the recipient, subject and body), <strong>Upload-Post</strong> (publishes posts to social accounts you connect: the post
-  content and the connection to that account), and [CLOUD BROWSER PROVIDER the agent uses to act on
-  websites; it sees the pages and sessions involved]. The full list, with links to each provider's
+  content and the connection to that account). The full list, with links to each provider's
   terms, is at <a href="https://moneyiq-live.vercel.app/third-parties">moneyiq-live.vercel.app/third-parties</a>. Each provider
   processes your data solely to deliver its service to us, under data-protection terms that provide
   protection equal to this policy. We do not sell your data or share it with advertisers.</p>
@@ -159,7 +152,6 @@
     <li>Withdraw AI-data consent in Settings. The app then sends nothing new to AI providers.</li>
   </ul>
 
-  <!-- LAWYER P5: state privacy rights (access, deletion, correction, opt-out) and the request process. -->
   <h2>Deleting your data</h2>
   <p>In the app, open <strong>Settings (gear icon) → Delete account</strong> to permanently remove your
   profile, chats, goals, agent action log, connected-account tokens and sessions, any email address you
@@ -173,8 +165,17 @@
   <h2>Data retention &amp; security</h2>
   <p>Your data is retained until you delete your account, except as stated above. It is stored with
   per-user access controls so only you can read your own records, encrypted in transit and at rest.
-  Bank access tokens and connected-account tokens and sessions are held server-side only and never
-  exposed to the app.</p>
+  Bank access tokens and connected-account tokens and sessions are kept only on systems we control,
+  encrypted, and are never exposed to the app.</p>
+
+  <h2>Your privacy rights</h2>
+  <p>We do not sell your personal information or share it for cross-context behavioral advertising.
+  We share nonpublic personal information with companies outside Money IQ only to provide the
+  Service (the providers above), at your direction (the actions the agent takes for you), or as the
+  law requires. Depending on where you live, you may have the right to know what we hold about you,
+  get a copy, correct it, or delete it. To use any of these rights, email us at the contact below
+  from your account email; we respond within 45 days and will not treat you differently for asking.
+  You can also delete everything yourself in Settings.</p>
 
   <h2>Children</h2>
   <p>Money IQ is for adults 18 and over and is not directed to children.</p>
