@@ -23,7 +23,7 @@
   <!-- Published 2026-12-09 on Ben's instruction. Reviewed 2026-12-08 by an AI (Claude), NOT a licensed attorney. -->
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Money IQ: AI Money Coach. Version agentic-1. Effective: December 9, 2026. Last updated: December 9, 2026.</p>
+  <p class="muted">Money IQ: AI Money Coach. Version agentic-1. Effective: December 9, 2026. Last updated: December 12, 2026.</p>
 
   <p>Money IQ is an AI money coach and agent. It reads your financial data to find money moves, and,
   if you turn on <strong>Full Permission</strong>, it carries those moves out for you: it sends
@@ -40,7 +40,7 @@
     and spending (and, if you choose, loans and investments). We use it to compute your cash flow and
     money leaks, to ground the coach's advice and actions in your real numbers, to generate your
     spending alerts, to confirm that an action worked (for example that a cancelled subscription
-    stopped charging), and to verify the savings and earnings our fees are based on. Our bank
+    stopped charging), and to verify the earnings our fee is based on. Our bank
     connection cannot initiate payments or move funds. Bank login credentials are handled by Plaid and
     are never seen or stored by Money IQ.</li>
     <li><strong>Your profile.</strong> The job, income, skills, and goals you tell the coach (typed in
@@ -52,27 +52,30 @@
     <li><strong>Accounts you connect for the agent.</strong> If you connect an email account or sign in
     to another service so the agent can act there, we store the access token or signed-in session the
     agent needs, encrypted and server-side only. We do not store passwords where the service offers a
-    token or session instead. The agent reads the messages and pages it needs to finish a task (for
-    example a merchant's reply to a cancellation, or a customer's message to your business).</li>
+    token or session instead. A Gmail account you connect is <strong>send-only</strong>: we get
+    permission to send email and to see your email address, and cannot read your mail.</li>
     <li><strong>The agent's action log.</strong> Each action the agent takes for you: what it did, for
     which merchant or recipient, the message it sent, when, and the result. Shown to you in the app.</li>
     <li><strong>Your consent record.</strong> Each time you agree to our Terms, turn Full Permission on
-    or off, or save or remove a card: your user ID, the date and time, the Terms version, your IP
+    or off: your user ID, the date and time, the Terms version, your IP
     address and your device.</li>
-    <li><strong>Payment information.</strong> Your saved card is collected and stored by
-    <a href="https://stripe.com/privacy">Stripe</a>. We receive only the card brand, last four digits,
-    expiry and a Stripe reference, plus the history of fees we charged and the savings or earnings
-    each fee was based on.</li>
+    <li><strong>Payout identity.</strong> To open your Stripe payout account you enter your legal name,
+    date of birth, the last 4 digits of your Social Security number, phone number, home address and bank
+    account. We pass them to <a href="https://stripe.com/privacy">Stripe</a> and keep an encrypted copy
+    of your name, date of birth, SSN last 4, phone number and address. Your full bank account and routing
+    numbers go from your device directly to Stripe; we keep only the last 4 digits of the account.</li>
     <li><strong>Business accounts the agent sets up for you.</strong> If the agent opens a Stripe
     account or other business tool for you, we receive that account's status, payouts and
-    customer-payment totals, to show your earnings and verify our fees. Stripe may require identity
-    details (for example name, date of birth, address, last 4 of SSN) to open the account; where you
-    provide them through us, we pass them to Stripe and keep only what is needed to keep the account
-    running.</li>
+    customer-payment totals, to show your earnings and verify our fee.</li>
+    <li><strong>Your city.</strong> If you allow location, the app uses your approximate location once to
+    fill in your city. We save the city to your account, not your coordinates.</li>
+    <li><strong>Photos and posts you share in the Room</strong>, and any problem report you send from the
+    app.</li>
     <li><strong>Businesses the agent contacts for you.</strong> If the agent finds potential
     customers for your business, we keep the public business details it used (business name,
     website, public email or phone) and when it contacted them, to run the outreach, match a later
-    payment to it for our fee, and honor opt-outs. An address that unsubscribes stays on a
+    payment to it for our fee, and honor opt-outs. We also keep the emails sent to them and read and
+    store their replies to our outreach mailboxes. An address that unsubscribes stays on a
     do-not-contact list, even after you delete your account, so it is never emailed again.</li>
     <li><strong>An email address you choose to leave as a guest or on our website.</strong> Stored and
     used to send you emails from Money IQ. Optional; every email has an unsubscribe link.</li>
@@ -81,7 +84,8 @@
     app. Never used to track you across other apps or websites.</li>
   </ul>
   <p>All of the above is linked to your account and used only to run and improve Money IQ. We do
-  <strong>not</strong> collect health, fitness, photo, contacts, or location data.</p>
+  <strong>not</strong> collect health or fitness data, your device's contacts, or your precise
+  location.</p>
 
   <h2>What stays on your device</h2>
   <p>Face ID / Touch ID is used only as an on-device lock for the app; the biometric data itself never
@@ -103,8 +107,7 @@
     worth alerting you about. This happens automatically, without you opening the app.</li>
     <li><strong>Agent tasks (with Full Permission on).</strong> To plan and carry out an action, the
     model receives the data above plus what the task needs: for example the subscription and its
-    charges, the merchant's contact details and replies, the content of messages in a connected email
-    account that relate to the task, and the pages of a website the agent is using for you. This
+    charges, the merchant's contact details, replies to our outreach, and the pages of a website the agent is using for you. This
     happens in the background, without you opening the app.</li>
   </ul>
   <p>The app asks for your permission before your first coach message, before you link a bank, and
@@ -125,8 +128,11 @@
   <p>Besides the recipients of actions above, we share data only with the service providers that make
   the app work: <strong>Plaid</strong> (bank connectivity), <strong>Supabase</strong> (secure database
   and authentication), <strong>Google</strong>, <strong>Anthropic</strong>, <strong>Groq</strong> and
-  <strong>OpenRouter</strong> (AI models, as described above), <strong>Stripe</strong> (stores your
-  card, processes our fees, and runs any payment account the agent opens for you),
+  <strong>OpenRouter</strong> (AI models, as described above), <strong>Stripe</strong> (collects our
+  fee from payments, and runs any payment account the agent opens for you),
+  <strong>OpenStreetMap services</strong> and <strong>Outscraper</strong> (business search: the city and
+  type of business searched for), <strong>Telnyx</strong> (text messages sent for a business),
+  <strong>Sentry</strong> (crash reports, not linked to your identity),
   <strong>Resend</strong> (delivers the product emails we send you: your email address and that
   email's contents, which can include your first name and a summary of your spending and goals;
   it also delivers the emails the agent sends for you: the recipient, subject and body), <strong>Upload-Post</strong> (publishes posts to social accounts you connect: the post
@@ -136,8 +142,8 @@
   protection equal to this policy. We do not sell your data or share it with advertisers.</p>
 
   <h2>Payments</h2>
-  <p>Our fees are charged to the card you saved at signup, as described in our Terms. Stripe stores
-  the card; we never see or store your full card number. App Store subscriptions, if any, are
+  <p>Our fee is 20% of verified earnings, taken by Stripe as a platform fee from the payment, as
+  described in our Terms. We do not ask you to save a payment card. App Store subscriptions, if any, are
   processed by Apple; manage or cancel them in your App Store account settings.</p>
 
   <h2>Your choices</h2>
@@ -145,16 +151,18 @@
     <li>Turn Full Permission off in Settings at any time. The agent stops starting new actions.</li>
     <li>Disconnect any connected account or linked bank in Settings. We delete the stored token or
     session.</li>
-    <li>Remove your saved card in Settings.</li>
     <li>Withdraw AI-data consent in Settings. The app then sends nothing new to AI providers.</li>
   </ul>
 
   <h2>Deleting your data</h2>
   <p>In the app, open <strong>Settings (gear icon) → Delete account</strong> to permanently remove your
   profile, chats, goals, agent action log, connected-account tokens and sessions, any email address you
-  left as a guest, and any linked-bank data from our servers. This also revokes our access to your
-  linked bank and connected accounts. We keep only what the law or a dispute requires: your consent
-  record and the record of fees charged and what each was based on, for 7 years. Accounts the agent
+  left as a guest, and any linked-bank data from our servers, revokes our access to your linked bank, and stops the
+  outreach and follow-up emails queued for you. Deleting the stored tokens does not by itself remove
+  our access on the other provider's side; you can also remove it in that provider's security settings.
+  We keep your consent record and the record of fees charged and what each was based on, for 7 years.
+  We also keep the record of businesses already emailed for you, the messages sent and received, any
+  preview pages made for them, and the do-not-contact list. Accounts the agent
   opened for you with other companies (for example a Stripe account) stay yours; close them with that
   company. Can't open the app? See
   <a href="https://benharveyai.com/moneyiq-delete.html">how to delete your account and data</a>.</p>
