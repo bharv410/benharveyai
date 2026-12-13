@@ -23,7 +23,7 @@
   <!-- Published 2026-12-09 on Ben's instruction. Reviewed 2026-12-08 by an AI (Claude), NOT a licensed attorney. -->
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Money IQ: AI Money Coach. Version agentic-1. Effective: December 9, 2026. Last updated: December 12, 2026.</p>
+  <p class="muted">Money IQ: AI Money Coach. Version agentic-1. Effective: December 9, 2026. Last updated: December 13, 2026.</p>
 
   <p>Money IQ is an AI money coach and agent. It reads your financial data to find money moves, and,
   if you turn on <strong>Full Permission</strong>, it carries those moves out for you: it sends
@@ -71,12 +71,16 @@
     fill in your city. We save the city to your account, not your coordinates.</li>
     <li><strong>Photos and posts you share in the Room</strong>, and any problem report you send from the
     app.</li>
-    <li><strong>Businesses the agent contacts for you.</strong> If the agent finds potential
-    customers for your business, we keep the public business details it used (business name,
-    website, public email or phone) and when it contacted them, to run the outreach, match a later
-    payment to it for our fee, and honor opt-outs. We also keep the emails sent to them and read and
-    store their replies to our outreach mailboxes. An address that unsubscribes stays on a
-    do-not-contact list, even after you delete your account, so it is never emailed again.</li>
+    <li><strong>Businesses the agent contacts for you (cashGPT).</strong> If the agent finds potential
+    customers for your business, we keep the public business details it used (business name, website,
+    public email or phone, and notes on what it found on their website) and when it contacted them, to
+    run the outreach, match a later payment to it for our fee, and honor opt-outs. We keep the emails
+    sent to them, and we read and store replies that reach our own outreach mailboxes. Replies to email
+    sent from your Gmail go to your Gmail inbox, which we cannot read. Outreach carries your name and
+    the business mailing address you give us, which we store and print in each cold email. An address
+    that unsubscribes stays on a do-not-contact list, even after you delete your account, so it is
+    never emailed again.</li>
+    <li><strong>Web browser tasks.</strong> See <a href="#browser">Cloud browser</a> below.</li>
     <li><strong>An email address you choose to leave as a guest or on our website.</strong> Stored and
     used to send you emails from Money IQ. Optional; every email has an unsubscribe link.</li>
     <li><strong>Subscription status.</strong> Whether you have an active App Store subscription.</li>
@@ -91,6 +95,28 @@
   <p>Money IQ's use and transfer to any other app of information received from Google APIs will adhere to the
   <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
   including the Limited Use requirements.</p>
+  <p>If you connect Gmail, we ask for permission to send email as you (<strong>gmail.send</strong>) and
+  to see your email address and basic profile (name). <strong>We cannot read your inbox</strong> or any
+  other mail. We use this only to send the email you authorized the agent to send, including cold sales
+  email to businesses you have never contacted, replies you have it send to those businesses, and
+  requests such as cancellations, and to identify and sign it as yours. We store your Gmail address and
+  the access tokens (encrypted), and keep a record of what was sent. Google does not allow unsolicited
+  commercial mail sent this way and may limit or suspend your Gmail or your whole Google account.</p>
+  <p>Limited Use: we do not sell Google user data, do not use it for advertising, and do not use it to
+  develop or train generalized AI or machine-learning models. We transfer it only as needed to provide
+  this feature, for security, or to comply with the law, and no person reads it except with your
+  permission, for security, or to comply with the law. Disconnect Gmail in Settings at any time.</p>
+
+  <h2 id="browser">Cloud browser</h2>
+  <p>When the agent uses a web browser for you, the task runs on a computer we operate or, if that is
+  unavailable, in a cloud browser hosted by <strong>Kernel</strong> and run from Google Cloud. You type
+  any password into the browser window yourself: the AI model is not given it, and we do not store it in
+  our database. The model (Claude) receives the text and controls of the pages the agent is using. A
+  cloud browser is Kernel's service, so what is shown and typed there passes through Kernel, and Kernel
+  keeps a saved browser profile (your sign-in) for you on each website so later tasks can reuse it. We
+  keep a record of each task (website, instructions, steps and outcome) until you delete your account.
+  <strong>Deleting your account does not by itself remove a saved Kernel browser profile</strong>; email
+  us (below) to have it removed.</p>
 
   <h2>What stays on your device</h2>
   <p>Face ID / Touch ID is used only as an on-device lock for the app; the biometric data itself never
@@ -133,7 +159,8 @@
   <p>Besides the recipients of actions above, we share data only with the service providers that make
   the app work: <strong>Plaid</strong> (bank connectivity), <strong>Supabase</strong> (secure database
   and authentication), <strong>Google</strong>, <strong>Anthropic</strong>, <strong>Groq</strong> and
-  <strong>OpenRouter</strong> (AI models, as described above), <strong>Stripe</strong> (collects our
+  <strong>OpenRouter</strong> (AI models, as described above), <strong>Kernel</strong> (cloud browser, as
+  described above), <strong>Stripe</strong> (collects our
   fee from payments, and runs any payment account the agent opens for you),
   <strong>OpenStreetMap services</strong> and <strong>Outscraper</strong> (business search: the city and
   type of business searched for), <strong>Telnyx</strong> (text messages sent for a business),
@@ -168,16 +195,19 @@
   remove it in that provider's security settings.
   We keep your consent record and the record of fees charged and what each was based on, for 7 years.
   We also keep the record of businesses already emailed for you, the messages sent and received, any
-  preview pages made for them, and the do-not-contact list. Accounts the agent
-  opened for you with other companies (for example a Stripe account) stay yours; close them with that
-  company. Can't open the app? See
+  preview pages made for them, and the do-not-contact list. We also turn off the payment links
+  the agent made and set your customers' subscriptions to end at the close of the paid month. Your Stripe
+  payout account is closed if it holds no money; otherwise it stays open. Other accounts the agent opened
+  for you with other companies stay yours; close them with that company. For a saved cloud-browser
+  profile, see <a href="#browser">Cloud browser</a>. Can't open the app? See
   <a href="https://benharveyai.com/moneyiq-delete.html">how to delete your account and data</a>.</p>
 
   <h2>Data retention &amp; security</h2>
   <p>Your data is retained until you delete your account, except as stated above. It is stored with
   per-user access controls so only you can read your own records, encrypted in transit and at rest.
   Bank access tokens and connected-account tokens and sessions are kept only on systems we control,
-  encrypted, and are never exposed to the app.</p>
+  encrypted, and are never exposed to the app. The exception is a saved cloud-browser sign-in, which Kernel
+  holds for us (see <a href="#browser">Cloud browser</a>).</p>
 
   <h2>Your privacy rights</h2>
   <p>We do not sell your personal information or share it for cross-context behavioral advertising.
