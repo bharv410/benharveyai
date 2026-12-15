@@ -55,7 +55,7 @@ client.auth.onAuthStateChange((event) => {
 setTimeout(async () => {
   const { data } = await client.auth.getSession();
   if (!data.session && form.style.display === "none") {
-    status.textContent = "This reset link is expired or already used. In the Billie Cash app, tap \"Forgot password?\" again for a fresh link.";
+    status.textContent = "This reset link is expired or already used. In the Billie Cash AI app, tap \"Forgot password?\" again for a fresh link.";
   }
 }, 5000);
 
@@ -70,7 +70,7 @@ form.addEventListener("submit", async (e) => {
   if (error) { err.textContent = error.message; return; }
   form.style.display = "none";
   status.textContent = "Done.";
-  ok.textContent = "Password updated. Open the Billie Cash app and sign in with your new password.";
+  ok.textContent = "Password updated. Open the Billie Cash AI app and sign in with your new password.";
 });
 </script>
 </body>
