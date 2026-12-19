@@ -23,7 +23,7 @@
   <!-- Published 2026-12-09 on Ben's instruction. Reviewed 2026-12-08 by an AI (Claude), NOT a licensed attorney. -->
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Billie Cash AI: AI Money Coach. Version agentic-1. Effective: December 9, 2026. Last updated: December 13, 2026.</p>
+  <p class="muted">Billie Cash AI: AI Money Coach. Version agentic-1. Effective: December 9, 2026. Last updated: December 18, 2026.</p>
 
   <p>Billie Cash AI is an AI money coach and agent. It reads your financial data to find money moves, and,
   if you turn on <strong>Full Permission</strong>, it carries those moves out for you: it sends
@@ -125,12 +125,21 @@
   <h2>AI processing</h2>
   <p>We use third-party AI providers: <strong>Google LLC</strong> (Gemini models),
   <strong>Anthropic, PBC</strong> (Claude models), and <strong>Groq, Inc.</strong> and
-  <strong>OpenRouter, Inc.</strong>, used as fallbacks when the primary provider is unavailable. Your
-  data is sent to them in three situations:</p>
+  <strong>OpenRouter, Inc.</strong>, used as fallbacks when the primary provider is unavailable.
+  We may also use <strong>DeepSeek</strong> models for some Coach tasks. DeepSeek is a China-based
+  provider, and its first-party API may process task data in China. We use that API only if you
+  have agreed to the current AI notice and have not linked a bank. DeepSeek's
+  <a href="https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html">Open Platform terms</a>
+  describe the developer service.
+  Your data is sent to our AI providers in the following situations:</p>
   <ul>
     <li><strong>Coaching replies (chat).</strong> Your message text, recent chat history, and a
     summary of your profile and cash flow (balances, income, spending by merchant and category,
     goals, spending limits, net worth) are sent to the model to produce an answer.</li>
+    <li><strong>Coach tasks you request.</strong> For the dedicated task runner, we send your request
+    and relevant recent chat to the model to write drafts, research information or create a
+    deliverable. The task runner excludes the automatically supplied bank and profile summaries.
+    A website preview you request may be accessible to anyone with its link.</li>
     <li><strong>Spending alerts (after you link a bank).</strong> When new transactions arrive from
     your bank, the transaction (merchant, amount, category), a rolling 90-day summary of your
     spending by category, your active goals and spending limits, and your profile (job, station,
@@ -159,7 +168,7 @@
   <p>Besides the recipients of actions above, we share data only with the service providers that make
   the app work: <strong>Plaid</strong> (bank connectivity), <strong>Supabase</strong> (secure database
   and authentication), <strong>Google</strong>, <strong>Anthropic</strong>, <strong>Groq</strong> and
-  <strong>OpenRouter</strong> (AI models, as described above), <strong>Kernel</strong> (cloud browser, as
+  <strong>OpenRouter</strong> and <strong>DeepSeek</strong> (AI models, as described above), <strong>Kernel</strong> (cloud browser, as
   described above), <strong>Stripe</strong> (collects our
   fee from payments, and runs any payment account the agent opens for you),
   <strong>OpenStreetMap services</strong> and <strong>Outscraper</strong> (business search: the city and
