@@ -23,7 +23,7 @@
   <!-- Published 2026-12-09 on Ben's instruction. Reviewed 2026-12-08 by an AI (Claude), NOT a licensed attorney. -->
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Billie Cash AI: AI Money Coach. Version agentic-1. Effective: December 9, 2026. Last updated: December 18, 2026.</p>
+  <p class="muted">Billie Cash AI: AI Money Coach. Version agentic-1. Effective: December 9, 2026. Last updated: December 26, 2026.</p>
 
   <p>Billie Cash AI is an AI money coach and agent. It reads your financial data to find money moves, and,
   if you turn on <strong>Full Permission</strong>, it carries those moves out for you: it sends
@@ -70,7 +70,12 @@
     <li><strong>Your city.</strong> If you allow location, the app uses your approximate location once to
     fill in your city. We save the city to your account, not your coordinates.</li>
     <li><strong>Photos and posts you share in the Room</strong>, and any problem report you send from the
-    app.</li>
+    app. Your handle and visible Group chat text may also appear in the Room’s private Telegram
+    group. Apple Push Notification service and Google Firebase Cloud Messaging may deliver a
+    notification with your handle and a preview of your post to other members.</li>
+    <li><strong>AI Receptionist calls and texts.</strong> When someone calls or texts an AI Receptionist
+    number, including a test, a caller’s speech is turned into text, and we store the phone number and
+    the transcript or messages.</li>
     <li><strong>Businesses Billie Cash AI contacts for you.</strong> If the agent finds potential
     customers for your business, we keep the public business details it used (business name, website,
     public email or phone, and notes on what it found on their website) and when it contacted them, to
@@ -126,33 +131,61 @@
   <p>We use third-party AI providers: <strong>Google LLC</strong> (Gemini models),
   <strong>Anthropic, PBC</strong> (Claude models), and <strong>Groq, Inc.</strong> and
   <strong>OpenRouter, Inc.</strong>, used as fallbacks when the primary provider is unavailable.
-  We may also use <strong>DeepSeek</strong> models for some Coach tasks. DeepSeek is a China-based
-  provider, and its first-party API may process task data in China. We use that API only if you
-  have agreed to the current AI notice and have not linked a bank. DeepSeek's
-  <a href="https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html">Open Platform terms</a>
+  OpenRouter passes requests to a model provider on its platform. These services support
+  coaching, spending alerts, playbooks and Deep Dive plans.
+  DeepSeek’s <a href="https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html">Open Platform terms</a>
   describe the developer service.
-  Your data is sent to our AI providers in the following situations:</p>
+  We send data to AI providers in the following situations:</p>
   <ul>
-    <li><strong>Coaching replies (chat).</strong> Your message text, recent chat history, and a
-    summary of your profile and cash flow (balances, income, spending by merchant and category,
-    goals, spending limits, net worth) are sent to the model to produce an answer.</li>
+    <li><strong>Coaching replies (chat).</strong> AI receives your message and recent chat. It may also
+    receive your profile (job, income, skills, goals and quiz answers), region, saved facts, money moves
+    and spending limits. Your financial summary can include balances, monthly income and expenses,
+    spending by merchant and category, debts and net worth. Billie may include your chosen play, the
+    playbook summary and first step, and logged earnings. Saved Deep Dive answers and plan details can
+    also inform replies.</li>
     <li><strong>Coach tasks you request.</strong> For the dedicated task runner, we send your request
     and relevant recent chat to the model to write drafts, research information or create a
     deliverable. The task runner excludes the automatically supplied bank and profile summaries.
     A website preview you request may be accessible to anyone with its link.</li>
+    <li><strong>DeepSeek for Coach tasks.</strong> Billie checks for a recorded agreement to the notice
+    naming DeepSeek. For writing, research or building tasks, Hangzhou DeepSeek (servers in China) may
+    receive your request and recent chat only if you have no linked bank. If enabled, a US-hosted version
+    can handle these tasks even with a linked bank. Billie excludes linked bank data from these requests.
+    Financial details you share in chat may still be included.</li>
+    <li><strong>Playbooks.</strong> To build a playbook, Billie sends AI your chosen play, profile and
+    financial summary (cash on hand, monthly income and expenses, net worth). Your language and region
+    may also be included.</li>
+    <li><strong>Deep Dive.</strong> Billie can save your answers to your profile before you agree to AI
+    processing or build a plan. To build it, Billie sends AI your answers, region, financial summary and
+    available linked bank details. Billie saves an optional email address you provide for money moves,
+    check-ins and reminders. We can email a plan only to the address on your signed-in account.</li>
     <li><strong>Spending alerts (after you link a bank).</strong> When new transactions arrive from
     your bank, the transaction (merchant, amount, category), a rolling 90-day summary of your
     spending by category, your active goals and spending limits, and your profile (job, station,
     monthly income, net-worth goal) are sent to the model so it can judge whether a purchase is
     worth alerting you about. This happens automatically, without you opening the app.</li>
-    <li><strong>Agent tasks (with Full Permission on).</strong> To plan and carry out an action, the
-    model receives the data above plus what the task needs: for example the subscription and its
-    charges, the merchant's contact details, replies to our outreach, and the pages of a website the agent is using for you. This
-    happens in the background, without you opening the app.</li>
+    <li><strong>Agent tasks (with Full Permission on).</strong> When Billie works for you, Anthropic
+    Claude may receive your city, profile and task details, including replies from businesses. To act for
+    you, Claude can also receive the financial and profile details above, subscription charges, merchant
+    contact details and the pages the agent uses. This can happen in the background, without you opening
+    the app.</li>
+    <li><strong>Business websites on iPhone.</strong> Billie receives your search filters and the
+    business details you submit for a website preview, including the name, trade, city, address, phone,
+    services, hours and photos you provide. To find a Google Maps listing, Billie sends Outscraper the
+    business name and any available address, city and trade. With your consent, Anthropic Claude reads
+    the website photos or screenshots you select. To draft a pitch, Claude may receive the business name,
+    trade and your notes. For some barbershop previews, OpenAI may receive the service count and whether
+    a city and phone number were provided.</li>
+    <li><strong>Group chat safety.</strong> Anthropic or Google checks Group chat posts and images for
+    safety even if you decline AI chat. Checks may include the post you reply to, recent messages and
+    your recently hidden posts.</li>
+    <li><strong>AI Receptionist.</strong> AI Receptionist sends Billie business details and demo
+    messages. Twilio handles live calls and texts. Anthropic Claude may use business details, call
+    transcripts and text messages to reply.</li>
   </ul>
-  <p>The app asks for your permission before your first coach message, before you link a bank, and
-  before Full Permission turns on. If you do not agree, the app sends nothing to any AI provider.
-  Each provider processes your data solely to return that reply, alert or task step, under
+  <p>Billie checks your account’s AI agreement before it sends your information to an AI provider for chat, playbooks, Deep Dive plans, listing photos or message drafts. An earlier agreement on file can still cover chat and playbooks. For a new Deep Dive plan, listing photo or message draft, Billie asks for the current agreement if needed. You can save Deep Dive answers without asking AI to build a plan.</p>
+  <p>If you use a website preview as a guest, Billie asks before it sends selected photos or business notes to Anthropic Claude. That choice applies only to the requested task. Group chat safety checks and an active AI Receptionist continue separately from AI chat.</p>
+  <p>Each AI provider processes your data solely for the purposes described above, under
   data-protection terms that provide protection equal to this policy, and none receives your bank
   login credentials.</p>
 
@@ -165,19 +198,21 @@
   policy.</p>
 
   <h2>Who we share with</h2>
-  <p>Besides the recipients of actions above, we share data only with the service providers that make
+  <p>Besides the recipients and Group chat services described above, we share data only with the service providers that make
   the app work: <strong>Plaid</strong> (bank connectivity), <strong>Supabase</strong> (secure database
-  and authentication), <strong>Google</strong>, <strong>Anthropic</strong>, <strong>Groq</strong> and
-  <strong>OpenRouter</strong> and <strong>DeepSeek</strong> (AI models, as described above), <strong>Kernel</strong> (cloud browser, as
+  and authentication), <strong>Google</strong>, <strong>Anthropic</strong>, <strong>Groq</strong>,
+  <strong>OpenRouter</strong>, <strong>DeepSeek</strong> and <strong>OpenAI</strong> (AI models, as
+  described above), <strong>Kernel</strong> (cloud browser, as
   described above), <strong>Stripe</strong> (collects our
   fee from payments, and runs any payment account the agent opens for you),
   <strong>OpenStreetMap services</strong> and <strong>Outscraper</strong> (business search: the city and
   type of business searched for), <strong>Telnyx</strong> (text messages sent for a business),
+  <strong>Twilio</strong> (AI Receptionist calls and texts, including speech transcription),
   <strong>Sentry</strong> (crash reports, not linked to your identity),
   <strong>Resend</strong> (delivers the product emails we send you: your email address and that
   email's contents, which can include your first name and a summary of your spending and goals;
   it also delivers the emails the agent sends for you: the recipient, subject and body), <strong>Upload-Post</strong> (publishes posts to social accounts you connect: the post
-  content and the connection to that account). The full list, with links to each provider's
+  content and the connection to that account). More information, including links to provider
   terms, is at <a href="https://moneyiq-live.vercel.app/third-parties">Third-Party Services</a>. Each provider
   processes your data solely to deliver its service to us, under data-protection terms that provide
   protection equal to this policy. We do not sell your data or share it with advertisers.</p>
@@ -194,7 +229,7 @@
     <li>Turn Full Permission off in Settings at any time. The agent stops starting new actions.</li>
     <li>Disconnect any connected account or linked bank in Settings. We delete the stored token or
     session.</li>
-    <li>Withdraw AI-data consent in Settings. The app then sends nothing new to AI providers.</li>
+    <li>Withdraw AI-data consent in Settings. This stops new coach messages, playbook and Deep Dive builds, website photo reads and AI pitch requests on this device. Once the server receives your choice, it stops those account requests and automatic AI spending alerts. The app can retry a failed sync at launch. Withdrawal cannot recall information already sent. Group chat safety checks and an active AI Receptionist stay on.</li>
   </ul>
 
   <h2>Deleting your data</h2>
