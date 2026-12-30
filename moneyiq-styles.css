@@ -1,7 +1,4 @@
-/* Money IQ — web. Base theme, ported from benharveyfit-ai's web/styles.css structure and
-   recolored to match the app's Theme (dark green) and the live privacy policy at
-   benharveyai.com/moneyiq-privacy.html: near-black green background, one emerald accent,
-   Georgia serif headlines, system sans body. One accent. No second color. */
+/* Billie Cash AI web theme. */
 
 :root {
   --bg:        #0B120D;  /* near-black green */

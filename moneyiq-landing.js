@@ -1,8 +1,4 @@
-/* Money IQ — landing motion. Dependency-free. Everything degrades gracefully and respects
-   prefers-reduced-motion. Ported/simplified from benharveyfit-ai's web/landing.js: the hero
-   chat self-types a station-aware exchange; sections reveal on scroll. No gallery/video/
-   web-app-login logic — Money IQ's web scaffold is marketing-only (App Store CTA), not a
-   second client. */
+/* Billie Cash AI landing motion respects reduced motion preferences. */
 (function () {
   'use strict';
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
